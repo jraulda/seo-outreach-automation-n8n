@@ -2,6 +2,10 @@
 
 Six example workflows covering lead qualification, human-reviewed outreach drafts, Gmail draft creation, follow-up preparation, CRM synchronization, and reply classification. The provider and lead data are fictional. Exports are **inactive**, with credential bindings removed.
 
+**Developed by Raúl de Alba for ISEB’s operations.**
+
+Read the [human-reviewed outreach case study](docs/case-study.md) for the process diagram, a fictional lead walkthrough, and the distinction between tested controls and pending reliability improvements.
+
 | Order | Workflow | Purpose |
 | --- | --- | --- |
 | 1 | Lead Qualification | Score evidence from a company site and save the result to CRM. |
